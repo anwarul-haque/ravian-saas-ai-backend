@@ -1,0 +1,11 @@
+**/__pycache__/
+__pycache__
+rvianEnv/
+config*
+OAI_CONFIG_LIST.json
+*.csv
+.cache
+.vscode
+/venv
+.env
+# /coding

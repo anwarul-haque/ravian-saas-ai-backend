@@ -1,0 +1,2 @@
+To run chat.py enter command in terminal:
+uvicorn main:app --reload

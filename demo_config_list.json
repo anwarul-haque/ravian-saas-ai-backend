@@ -1,0 +1,13 @@
+[
+
+    {
+        "model": "gpt-4o-mini",
+        "api_key": ""
+    },
+
+    {
+        "model": "gpt-4o",
+        "api_key": ""
+    }
+]
+
